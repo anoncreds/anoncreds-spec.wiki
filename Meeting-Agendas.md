@@ -1,5 +1,5 @@
 ### Zoom Link
- [add zoom link here]
+ [https://us02web.zoom.us/j/85188125213?pwd=UHRUVlgweFJ0T0g4SVdDUytYSkxJUT09](https://us02web.zoom.us/j/85188125213?pwd=UHRUVlgweFJ0T0g4SVdDUytYSkxJUT09)
 
 
 ### Next Meeting
