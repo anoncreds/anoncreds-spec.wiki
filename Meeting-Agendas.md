@@ -6,7 +6,7 @@ Meeting Time: Weekly, Mondays at 07:00 Pacific/Vancouver (fixed) 16:00 CET (almo
 
 ### Next Meeting
 
-* [WG-2022-04-18](WG-2022-04-18)
+* [WG-2022-04-25](WG-2022-04-25)
 
 ### Meeting History
 
