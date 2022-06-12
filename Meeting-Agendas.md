@@ -10,7 +10,7 @@ Meeting Time: Weekly, Mondays at 07:00 Pacific/Vancouver (fixed) 16:00 CET (almo
 
 ### Meeting History
 
-* [Working Group Meeting, May 16, 2022](WG-2022-05-16)
+* [WG-2022-05-16](WG-2022-05-16) - Determining how much detail to put into the cryptography sections
 * [WG-2022-05-09](WG-2022-05-09) - 
 * [WG-2022-05-02](WG-2022-05-02) - discussion about the level of detail about the algorithms and the Indy AnonCreds implementation to put into the spec.
 * [WG-2022-04-25](WG-2022-04-25) - logos, data setup up Cred Def, to do: skeletons of issue & present and break into files 
