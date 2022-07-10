@@ -7,10 +7,10 @@ Meeting Time: Weekly, Mondays at 07:00 Pacific/Vancouver (fixed) 16:00 CET (almo
 ### Next Meeting
 
 [Working Group Meeting, July 11, 2022](WG-2022-07-11)
-[Working Group Meeting, June 27, 2022](WG-2022-06-27)
 
 ### Meeting History
 
+* [WG-2022-06-27](WG-2022-06-27) - Merge of first cyrptographic algorithm, review of revocation section
 * [WG-2022-06-13](WG-2022-06-13) - 
 * [WG-2022-05-16](WG-2022-05-16) - Determining how much detail to put into the cryptography sections
 * [WG-2022-05-09](WG-2022-05-09) - 
