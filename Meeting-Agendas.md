@@ -6,6 +6,7 @@ Meeting Time: Weekly, Mondays at 07:00 Pacific/Vancouver (fixed) 16:00 CET (almo
 
 ### Next Meeting
 
+[Working Group Meeting, July 11, 2022](WG-2022-07-11)
 [Working Group Meeting, June 27, 2022](WG-2022-06-27)
 
 ### Meeting History
