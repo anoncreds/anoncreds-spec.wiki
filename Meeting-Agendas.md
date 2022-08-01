@@ -6,10 +6,11 @@ Meeting Time: Weekly, Mondays at 07:00 Pacific/Vancouver (fixed) 16:00 CET (almo
 
 ### Next Meeting
 
-[Working Group Meeting, July 25, 2022](WG-2022-07-25) - cheqd about AnonCreds resources on the cheqd network
+[Working Group Meeting, August 1, 2022](WG-2022-08-01) - Ledger agnostic identifiers and AnonCreds Objects Methods
 
 ### Meeting History
 
+* [WG-2022-07-25](WG-2022-07-25) - cheqd about AnonCreds resources on the cheqd network
 * [WG-2022-07-11](WG-2022-07-11) - Discussion of revocation, the use of DIDs and the fencing of cryptographic sections
 * [WG-2022-06-27](WG-2022-06-27) - Merge of first cyrptographic algorithm, review of revocation section
 * [WG-2022-06-13](WG-2022-06-13) - 
