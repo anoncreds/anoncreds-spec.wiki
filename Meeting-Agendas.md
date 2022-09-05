@@ -6,7 +6,7 @@ Meeting Time: Weekly, Mondays at 07:00 Pacific/Vancouver (fixed) 16:00 CET (almo
 
 ### Next Meeting
 
-[Working Group Meeting, August 22, 2022](WG-2022-08-22) - PRs, an AnonCreds Objects Methods Registry, AnonCreds as an open source project
+[Working Group Meeting, September 5, 2022](WG-2022-09-05) - PRs, review AnonCreds Objects Methods Registry, AnonCreds as an open source project, latex in Spec-Up
 
 ### Meeting History
 
