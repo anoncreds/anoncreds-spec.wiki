@@ -10,6 +10,7 @@ Meeting Time: Weekly, Mondays at 07:00 Pacific/Vancouver (fixed) 16:00 CET (almo
 
 ### Meeting History
 
+* [WG-2022-08-22](WG-2022-08-22) - PRs, an AnonCreds Objects Methods Registry, AnonCreds as an open source project
 * [WG-2022-08-08](WG-2022-08-08) - PRs, more on AnonCreds Objects Methods
 * [WG-2022-08-01](WG-2022-08-01) - Ledger agnostic identifiers and AnonCreds Objects Methods
 * [WG-2022-07-25](WG-2022-07-25) - cheqd about AnonCreds resources on the cheqd network
