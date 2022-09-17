@@ -6,10 +6,11 @@ Meeting Time: Weekly, Mondays at 07:00 Pacific/Vancouver (fixed) 16:00 CET (almo
 
 ### Next Meeting
 
-[Working Group Meeting, September 5, 2022](WG-2022-09-05) - PRs, review AnonCreds Objects Methods Registry, AnonCreds as an open source project, latex in Spec-Up
+[Working Group Meeting, September 19, 2022](WG-2022-09-19) - PRs, VDR agnostic AnonCreds ("AnonCreds VDR Methods"), AnonCreds as an open source project, AnonCreds proofs in W3C VP (or VC) format, latex in Spec-Up
 
 ### Meeting History
 
+* [WG-2022-09-05](WG-2022-09-05) - PRs, review AnonCreds Objects Methods Registry, AnonCreds as an open source project, latex in Spec-Up
 * [WG-2022-08-22](WG-2022-08-22) - PRs, an AnonCreds Objects Methods Registry, AnonCreds as an open source project
 * [WG-2022-08-08](WG-2022-08-08) - PRs, more on AnonCreds Objects Methods
 * [WG-2022-08-01](WG-2022-08-01) - Ledger agnostic identifiers and AnonCreds Objects Methods
