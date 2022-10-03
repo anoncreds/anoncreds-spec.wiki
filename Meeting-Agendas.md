@@ -6,7 +6,7 @@ Meeting Time: Weekly, Mondays at 07:00 Pacific/Vancouver (fixed) 16:00 CET (almo
 
 ### Next Meeting
 
-[Working Group Meeting, October 2, 2022](WG-2022-10-02) - New contributors and new PRs from RWoT, AnonCreds verifiable credential and presentations in W3C format, AnonCreds as an open source project
+[Working Group Meeting, October 3, 2022](WG-2022-10-03) - New contributors and new PRs from RWoT, AnonCreds verifiable credential and presentations in W3C format, AnonCreds as an open source project
 
 ### Meeting History
 
