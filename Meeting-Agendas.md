@@ -6,10 +6,11 @@ Meeting Time: Weekly, Mondays at 07:00 Pacific/Vancouver (fixed) 16:00 in Centra
 
 ### Next Meeting
 
-[Working Group Meeting, October 10, 2022](WG-2022-10-10) - PRs from RWoT, VDR-Agnostic AnonCreds, AnonCreds verifiable credential and presentations in W3C format, AnonCreds as an open source project.
+[Working Group Meeting, October 17, 2022](WG-2022-10-17) - PRs, VDR-Agnostic AnonCreds, AnonCreds verifiable credential and presentations in W3C format, AnonCreds as an open source project.
 
 ### Meeting History
 
+* [WG-2022-10-10](WG-2022-10-10) - PRs from RWoT, VDR-Agnostic AnonCreds, AnonCreds verifiable credential and presentations in W3C format, AnonCreds as an open source project.
 * [WG-2022-10-03](WG-2022-10-03) - New contributors and new PRs from RWoT, AnonCreds verifiable credential and presentations in W3C format, AnonCreds as an open source project
 * [WG-2022-09-19](WG-2022-09-19) - PRs, VDR agnostic AnonCreds ("AnonCreds VDR Methods"), AnonCreds as an open source project, AnonCreds proofs in W3C VP (or VC) format, latex in Spec-Up
 * [WG-2022-09-05](WG-2022-09-05) - PRs, review AnonCreds Objects Methods Registry, AnonCreds as an open source project, latex in Spec-Up
