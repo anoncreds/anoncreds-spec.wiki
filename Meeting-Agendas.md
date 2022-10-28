@@ -6,7 +6,7 @@ Meeting Time: Weekly, Mondays at 07:00 Pacific/Vancouver (fixed) 16:00 in Centra
 
 ### Next Meeting
 
-[Working Group Meeting, October 31, 2022](WG-2022-10-31) - Moving into Hyperledger, AnonCreds verifiable credential and presentations in W3C format, PRs, To Dos.
+[Working Group Meeting, October 31, 2022](WG-2022-10-31) - Moving into Hyperledger, AnonCreds verifiable credential and presentations in W3C format, PRs and Issues, To Dos.
 
 ### Meeting History
 
