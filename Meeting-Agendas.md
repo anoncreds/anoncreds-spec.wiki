@@ -2,14 +2,15 @@
 
 Zoom Link: [https://us02web.zoom.us/j/85188125213?pwd=UHRUVlgweFJ0T0g4SVdDUytYSkxJUT09](https://us02web.zoom.us/j/85188125213?pwd=UHRUVlgweFJ0T0g4SVdDUytYSkxJUT09)
 
-Meeting Time: Weekly, Mondays at 07:00 Pacific/Vancouver (fixed) 16:00 in Central Europe(almost always...)
+Meeting Time: Weekly, Mondays at 07:00 Pacific/Vancouver (fixed) 16:00 in Central Europe (almost always...)
 
 ### Next Meeting
 
-[Working Group Meeting, October 24, 2022](WG-2022-10-24) - PRs, VDR-Agnostic AnonCreds, AnonCreds verifiable credential and presentations in W3C format, AnonCreds as an open source project.
+[Working Group Meeting, October 31, 2022](WG-2022-10-31) - Moving into Hyperledger, AnonCreds verifiable credential and presentations in W3C format, PRs, To Dos.
 
 ### Meeting History
 
+* [WG-2022-10-24](WG-2022-10-24) - PRs, VDR-Agnostic AnonCreds, AnonCreds verifiable credential and presentations in W3C format, AnonCreds as an open source project.
 * [WG-2022-10-17](WG-2022-10-17) - PRs, VDR-Agnostic AnonCreds, AnonCreds verifiable credential and presentations in W3C format, AnonCreds as an open source project.
 * [WG-2022-10-10](WG-2022-10-10) - PRs from RWoT, VDR-Agnostic AnonCreds, AnonCreds verifiable credential and presentations in W3C format, AnonCreds as an open source project.
 * [WG-2022-10-03](WG-2022-10-03) - New contributors and new PRs from RWoT, AnonCreds verifiable credential and presentations in W3C format, AnonCreds as an open source project
